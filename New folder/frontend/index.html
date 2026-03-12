@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="KYC Document Validation — internal document review and approval workflow." />
+    <meta name="theme-color" content="#f8fafc" />
+    <title>KYC Document Validation</title>
+    <style>
+      html, body { margin: 0; min-height: 100%; background: #f8fafc; color: #1e293b; font-family: system-ui, -apple-system, sans-serif; }
+      #app { min-height: 100vh; width: 100%; }
+      .load-placeholder { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+      .load-placeholder span { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #94a3b8; animation: pulse 1.2s ease-in-out infinite; }
+      .load-placeholder span:nth-child(2) { animation-delay: 0.2s; margin-left: 6px; }
+      .load-placeholder span:nth-child(3) { animation-delay: 0.4s; margin-left: 6px; }
+      @keyframes pulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div class="load-placeholder" aria-hidden="true"><span></span><span></span><span></span></div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
